@@ -49,17 +49,19 @@ config.editAfterSelectThumbnailImage // avatar: tap thumb → edit; maxSelectCou
 | `maxSelectVideoDuration` | `maxSelectVideoDurationSec` |
 | `themeColor` / `showIndexOnSelectBtn` | `ui.*` |
 
-## App integration (composite)
+## Integration
 
 ```kotlin
-include(":zlphotobrowser")
-project(":zlphotobrowser").projectDir =
-    file("../zlphoto-android/zlphotobrowser")
-```
+// settings.gradle.kts
+dependencyResolutionManagement {
+    repositories {
+        google()
+        mavenCentral()
+        maven { url = uri("https://jitpack.io") }
+    }
+}
 
-JitPack:
-
-```kotlin
+// module build.gradle.kts
 implementation("com.github.unthetc:zlphoto-android:0.1.0")
 ```
 
