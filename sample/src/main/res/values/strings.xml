@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ZLPhotoBrowser Sample</string>
+    <string name="sample_pick_images">Pick images (max 9)</string>
+    <string name="sample_pick_videos">Pick video (max 120s)</string>
+    <string name="sample_pick_mix">Images or video (mutex)</string>
+    <string name="sample_pick_avatar">Avatar 1:1</string>
+    <string name="sample_pick_theme">Pick with orange theme</string>
+    <string name="sample_edit">Edit last image</string>
+    <string name="sample_pick_hint">Pick an image first</string>
+    <string name="sample_result">Selected %1$d item(s)</string>
+    <string name="sample_edited">Edited</string>
+    <string name="sample_cancelled">Cancelled</string>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="zl_bg_black">#FF000000</color>
+    <color name="zl_bg_panel">#F21C1C1E</color>
+    <color name="zl_accent">#FF07C160</color>
+    <color name="zl_text_primary">#FFFFFFFF</color>
+    <color name="zl_text_secondary">#FFB0B0B0</color>
+    <color name="zl_mask">#66000000</color>
+    <color name="zl_divider">#33FFFFFF</color>
+    <color name="zl_camera_bg">#FF2C2C2E</color>
+</resources>

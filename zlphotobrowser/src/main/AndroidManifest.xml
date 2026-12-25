@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Android 12/12L：读相册 -->
+    <uses-permission
+        android:name="android.permission.READ_EXTERNAL_STORAGE"
+        android:maxSdkVersion="32" />
+    <!-- Android 13+ -->
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+    <uses-permission android:name="android.permission.READ_MEDIA_VIDEO" />
+    <!-- Android 14 部分相册 -->
+    <uses-permission android:name="android.permission.READ_MEDIA_VISUAL_USER_SELECTED" />
+    <uses-permission android:name="android.permission.CAMERA" />
+
+    <application>
+        <activity
+            android:name=".picker.ui.ZLAlbumActivity"
+            android:exported="false"
+            android:theme="@style/Theme.ZLPhotoBrowser" />
+        <activity
+            android:name=".picker.ui.ZLPreviewActivity"
+            android:exported="false"
+            android:theme="@style/Theme.ZLPhotoBrowser" />
+        <activity
+            android:name=".edit.ui.ZLEditImageActivity"
+            android:exported="false"
+            android:theme="@style/Theme.ZLPhotoBrowser"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".edit.ui.ZLInputTextActivity"
+            android:exported="false"
+            android:theme="@style/Theme.ZLPhotoBrowser"
+            android:windowSoftInputMode="adjustNothing" />
+        <activity
+            android:name=".edit.ui.ZLClipImageActivity"
+            android:exported="false"
+            android:theme="@style/Theme.ZLPhotoBrowser" />
+
+        <!-- 库专属 FileProvider。 -->
+        <provider
+            android:name=".util.ZLEditFileProvider"
+            android:authorities="${applicationId}.zlphotobrowser.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/zl_edit_file_paths" />
+        </provider>
+    </application>
+</manifest>

@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/zl_bg_black">
+
+    <androidx.viewpager2.widget.ViewPager2
+        android:id="@+id/zl_preview_pager"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <!-- 预览顶栏。 -->
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/zl_toolbar_height"
+        android:background="#66000000"
+        android:paddingHorizontal="8dp">
+
+        <ImageView
+            android:id="@+id/zl_preview_back"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_gravity="center_vertical|start"
+            android:contentDescription="@null"
+            android:padding="8dp"
+            android:src="@drawable/zl_nav_back" />
+
+        <TextView
+            android:id="@+id/zl_preview_select"
+            android:layout_width="@dimen/zl_badge_size"
+            android:layout_height="@dimen/zl_badge_size"
+            android:layout_gravity="center_vertical|end"
+            android:layout_marginEnd="12dp"
+            android:background="@drawable/zl_btn_unselected"
+            android:gravity="center"
+            android:includeFontPadding="false"
+            android:textColor="@android:color/white"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+    </FrameLayout>
+
+    <!-- 预览底栏。 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:background="#CC000000"
+        android:orientation="vertical"
+        android:paddingTop="8dp"
+        android:paddingBottom="10dp">
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/zl_preview_thumbs"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/zl_preview_thumb"
+            android:clipToPadding="false"
+            android:paddingHorizontal="12dp"
+            android:visibility="gone" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/zl_bottom_bar_height"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingHorizontal="16dp">
+
+            <TextView
+                android:id="@+id/zl_preview_edit"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:gravity="center_vertical"
+                android:text="@string/zl_edit"
+                android:textColor="@color/zl_text_primary"
+                android:textSize="16sp" />
+
+            <View
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_weight="1" />
+
+            <TextView
+                android:id="@+id/zl_preview_done"
+                android:layout_width="wrap_content"
+                android:layout_height="@dimen/zl_done_btn_height"
+                android:background="@drawable/zl_bg_done_btn"
+                android:gravity="center"
+                android:minWidth="72dp"
+                android:paddingHorizontal="14dp"
+                android:text="@string/zl_done"
+                android:textColor="@color/zl_text_primary"
+                android:textSize="15sp"
+                tools:text="完成(2)" />
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

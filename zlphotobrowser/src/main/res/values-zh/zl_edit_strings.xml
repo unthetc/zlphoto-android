@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="zl_edit_done">完成</string>
+    <string name="zl_edit_cancel">取消</string>
+    <string name="zl_edit_undo">撤销</string>
+    <string name="zl_edit_redo">重做</string>
+    <string name="zl_edit_clip_rotate">旋转</string>
+    <string name="zl_edit_clip_revert">还原</string>
+    <string name="zl_edit_text_hint">输入文字</string>
+    <string name="zl_edit_text_confirm">确定</string>
+    <string name="zl_edit_text_style">文字样式</string>
+    <string name="zl_edit_text_remove_tip">拖到此处删除</string>
+    <string name="zl_edit_load_failed">图片加载失败</string>
+    <string name="zl_edit_export_failed">导出失败</string>
+    <string name="zl_edit_brightness">亮度</string>
+    <string name="zl_edit_contrast">对比度</string>
+    <string name="zl_edit_saturation">饱和度</string>
+    <string name="zl_edit_filter_normal">原图</string>
+    <string name="zl_edit_filter_chrome">铬黄</string>
+    <string name="zl_edit_filter_fade">褪色</string>
+    <string name="zl_edit_filter_instant">冲印</string>
+    <string name="zl_edit_filter_process">冲印2</string>
+    <string name="zl_edit_filter_transfer">岁月</string>
+    <string name="zl_edit_filter_sepia">怀旧</string>
+    <string name="zl_edit_filter_mono">黑白</string>
+    <string name="zl_edit_tool_draw">涂鸦</string>
+    <string name="zl_edit_tool_clip">裁剪</string>
+    <string name="zl_edit_tool_text">文字</string>
+    <string name="zl_edit_tool_mosaic">马赛克</string>
+    <string name="zl_edit_tool_filter">滤镜</string>
+    <string name="zl_edit_tool_adjust">调色</string>
+</resources>

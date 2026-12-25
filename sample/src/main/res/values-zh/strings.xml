@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ZLPhotoBrowser 示例</string>
+    <string name="sample_pick_images">选图（最多 9）</string>
+    <string name="sample_pick_videos">选视频（最长 120 秒）</string>
+    <string name="sample_pick_mix">图/视频互斥</string>
+    <string name="sample_pick_avatar">头像 1:1</string>
+    <string name="sample_pick_theme">橙色主题选图</string>
+    <string name="sample_edit">编辑上一张</string>
+    <string name="sample_pick_hint">请先选一张图</string>
+    <string name="sample_result">已选 %1$d 项</string>
+    <string name="sample_edited">已编辑</string>
+    <string name="sample_cancelled">已取消</string>
+</resources>

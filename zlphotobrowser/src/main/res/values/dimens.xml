@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 相册网格尺寸。 -->
+    <dimen name="zl_grid_spacing">1.5dp</dimen>
+    <!-- 选中按钮尺寸。 -->
+    <dimen name="zl_badge_size">24dp</dimen>
+    <dimen name="zl_check_size">24dp</dimen>
+    <dimen name="zl_badge_margin">5dp</dimen>
+    <dimen name="zl_toolbar_height">44dp</dimen>
+    <dimen name="zl_bottom_bar_height">50dp</dimen>
+    <dimen name="zl_bucket_cover">56dp</dimen>
+    <dimen name="zl_preview_thumb">64dp</dimen>
+    <dimen name="zl_done_btn_height">32dp</dimen>
+    <dimen name="zl_done_btn_radius">5dp</dimen>
+</resources>

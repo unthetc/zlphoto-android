@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.github.zlphotobrowser.picker.ui.SquareFrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:foreground="?attr/selectableItemBackground">
+
+    <ImageView
+        android:id="@+id/zl_thumb"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/zl_camera_bg"
+        android:scaleType="centerCrop" />
+
+    <View
+        android:id="@+id/zl_mask"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/zl_mask"
+        android:visibility="gone" />
+
+    <!-- 选中角标。 -->
+    <TextView
+        android:id="@+id/zl_index"
+        android:layout_width="@dimen/zl_badge_size"
+        android:layout_height="@dimen/zl_badge_size"
+        android:layout_gravity="top|end"
+        android:layout_margin="@dimen/zl_badge_margin"
+        android:background="@drawable/zl_btn_unselected"
+        android:gravity="center"
+        android:includeFontPadding="false"
+        android:textColor="@color/zl_text_primary"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        tools:text="1" />
+
+    <TextView
+        android:id="@+id/zl_duration"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|start"
+        android:layout_margin="4dp"
+        android:shadowColor="#80000000"
+        android:shadowDx="1"
+        android:shadowDy="1"
+        android:shadowRadius="2"
+        android:textColor="@color/zl_text_primary"
+        android:textSize="11sp"
+        android:visibility="gone"
+        tools:text="0:12"
+        tools:visibility="visible" />
+</com.github.zlphotobrowser.picker.ui.SquareFrameLayout>

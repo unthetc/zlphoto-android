@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="zl_album_all">最近项目</string>
+    <string name="zl_album_unnamed">相册</string>
+    <string name="zl_album_count">%1$d</string>
+    <string name="zl_album_empty">暂无图片或视频</string>
+    <string name="zl_done">完成</string>
+    <string name="zl_done_count">完成 (%1$d)</string>
+    <string name="zl_preview">预览</string>
+    <string name="zl_preview_index">%1$d/%2$d</string>
+    <string name="zl_edit">编辑</string>
+    <string name="zl_edit_unavailable">编辑器尚未就绪</string>
+    <string name="zl_camera">拍摄</string>
+    <string name="zl_camera_failed">无法打开相机</string>
+    <string name="zl_select_limit">最多选择 %1$d 项</string>
+    <string name="zl_select_mutual_exclusion">图片与视频不能同时选择</string>
+    <string name="zl_select_video_duration">不能选择超过 %1$d 秒的视频</string>
+    <string name="zl_select_video_count">最多选择 %1$d 个视频</string>
+    <string name="zl_select_gif_disabled">不能选择 GIF</string>
+    <string name="zl_permission_media_denied">需要媒体访问权限</string>
+    <string name="zl_permission_camera_denied">需要相机权限</string>
+</resources>

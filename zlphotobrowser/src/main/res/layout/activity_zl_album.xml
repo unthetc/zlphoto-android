@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/zl_bg_black">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <!-- 顶栏。 -->
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/zl_toolbar_height"
+            android:paddingHorizontal="8dp">
+
+            <ImageView
+                android:id="@+id/zl_album_close"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_gravity="center_vertical|start"
+                android:contentDescription="@string/zl_done"
+                android:padding="8dp"
+                android:src="@drawable/zl_nav_close" />
+
+            <LinearLayout
+                android:id="@+id/zl_album_title_row"
+                android:layout_width="wrap_content"
+                android:layout_height="32dp"
+                android:layout_gravity="center"
+                android:background="@drawable/zl_bg_album_title"
+                android:gravity="center"
+                android:orientation="horizontal"
+                android:paddingHorizontal="12dp">
+
+                <TextView
+                    android:id="@+id/zl_album_title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:ellipsize="end"
+                    android:maxLines="1"
+                    android:maxWidth="180dp"
+                    android:textColor="@color/zl_text_primary"
+                    android:textSize="15sp"
+                    android:textStyle="bold"
+                    tools:text="最近项目" />
+
+                <ImageView
+                    android:layout_width="12dp"
+                    android:layout_height="12dp"
+                    android:layout_marginStart="4dp"
+                    android:contentDescription="@null"
+                    android:src="@drawable/zl_arrow_down" />
+            </LinearLayout>
+        </FrameLayout>
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1">
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/zl_album_recycler"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:clipToPadding="false"
+                android:overScrollMode="never" />
+
+            <TextView
+                android:id="@+id/zl_album_empty"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:text="@string/zl_album_empty"
+                android:textColor="@color/zl_text_secondary"
+                android:visibility="gone" />
+        </FrameLayout>
+
+        <!-- 底栏勾选项。 -->
+        <LinearLayout
+            android:id="@+id/zl_album_toggle_row"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingHorizontal="16dp"
+            android:paddingVertical="8dp"
+            android:visibility="gone">
+
+            <CheckBox
+                android:id="@+id/zl_album_toggle_check"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" />
+
+            <TextView
+                android:id="@+id/zl_album_toggle_label"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="4dp"
+                android:layout_weight="1"
+                android:textColor="@color/zl_text_primary"
+                android:textSize="14sp" />
+        </LinearLayout>
+
+        <!-- 底栏：预览 | 完成(n) -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/zl_bottom_bar_height"
+            android:background="@color/zl_bg_black"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingHorizontal="16dp">
+
+            <TextView
+                android:id="@+id/zl_album_preview"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:gravity="center_vertical"
+                android:text="@string/zl_preview"
+                android:textColor="@color/zl_text_primary"
+                android:textSize="16sp" />
+
+            <View
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_weight="1" />
+
+            <TextView
+                android:id="@+id/zl_album_done"
+                android:layout_width="wrap_content"
+                android:layout_height="@dimen/zl_done_btn_height"
+                android:background="@drawable/zl_bg_done_btn"
+                android:gravity="center"
+                android:minWidth="72dp"
+                android:paddingHorizontal="14dp"
+                android:text="@string/zl_done"
+                android:textColor="@color/zl_text_primary"
+                android:textSize="15sp" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <FrameLayout
+        android:id="@+id/zl_bucket_panel"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#99000000"
+        android:clickable="true"
+        android:focusable="true"
+        android:visibility="gone">
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/zl_bucket_recycler"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="top"
+            android:layout_marginTop="@dimen/zl_toolbar_height"
+            android:background="@color/zl_bg_panel"
+            android:maxHeight="420dp"
+            android:paddingVertical="8dp" />
+    </FrameLayout>
+</FrameLayout>
